@@ -55,8 +55,8 @@
 
 - [Y.Rahul Kumar - Frontend Developer](https://github.com/Rahulkumar-1224)
 - [Jishnu Vardhan - Frontend Developer](https://github.com/username1)
-- [T.Tushar Sriram- Database Administrator](https://github.com/username2)
-- [Ch.Bhuvan- Backend Developer](https://github.com/username3)
+- [T.Tushar Sriram- Database Administrator](https://github.com/Tushar451807)
+- [Ch.Bhuvan- Backend Developer](https://github.com/CH-Bhuvan)
 - [Abhiram Nidumolu - Backend Developer](https://github.com/AbhiramNidumolu)
 
 ## License
